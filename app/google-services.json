@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "52499775700",
+    "project_id": "uas-gilang-2aaa4",
+    "storage_bucket": "uas-gilang-2aaa4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:52499775700:android:70fad0bf2cac672396bb41",
+        "android_client_info": {
+          "package_name": "com.example.uas_gilang"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6VcLFxsw6zqI8UfRp2yLFntb0eL4O75k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
